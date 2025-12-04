@@ -1,0 +1,15 @@
+{
+    "signup": {
+      "password": "Pass@9988",
+      "password_repeat": "Pass@9988",
+      "first_name": "nimecepopi",
+      "last_name": "kaqulac",
+      "email_id": "bogysawaj@yopmail.com"
+    },
+    "login": {
+      "email": "shivam@yopmail.com",
+      "email_id": "shivam@yopmail.com",
+      "password": "Pass@9988"
+    }
+  }
+  

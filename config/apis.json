@@ -1,0 +1,39 @@
+{
+    "signup": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/signup"
+    },
+    "send_otp": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/otp/send"
+    },
+    "verify_otp": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/otp/verify"
+    },
+    "login": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/"
+    },
+    "forgot_password": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/forgot_password"
+    },
+    "reset_password": {
+        "method": "PUT",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/reset_password"
+    },
+    "refresh_token": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/login/refresh"
+    },
+
+    "workspace_list": {
+        "method": "GET",
+        "endpoint": "/sigma/api/v1/workspace/list"
+    },
+    "workspace_create": {
+        "method": "POST",
+        "endpoint": "https://api.beemerbenzbentley.site/sigma/api/v1/workspace/create"
+    }
+}
